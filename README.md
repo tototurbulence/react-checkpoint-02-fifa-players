@@ -1,4 +1,5 @@
 # React Checkpoint 02 - FIFA Players Cards
+<img width="1658" height="615" alt="image" src="https://github.com/user-attachments/assets/3eb459ad-595d-422b-a1f5-a2187d1fad8b" />
 
 ## Objectif
 
